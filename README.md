@@ -1,8 +1,17 @@
-##Cyber Security
+# 🛡️ Cyber Security
 
-#Infomation
--Name: Weeraphat Krunitiwat (Stamp)<br>
--Student Id: 6802041510091<br>
--Hobby: Read a book Excercise and Develop a Game<br>
--Interests: Develop a Game<br>
--Expectations for this course: I want to implement the highest possible level of security for my game.<br>
+## 👤 About Me
+
+| Profile | Details |
+| --- | --- |
+| 👋 **Name** | Weeraphat Krunitiwat (Stamp) |
+| 🎓 **Student ID** | 6802041510091 |
+
+## 🎮 Hobbies & Interests
+
+- 📚 **Hobbies:** Reading, exercising, and developing games
+- 🕹️ **Interest:** Game development
+
+## 🎯 Course Goal
+
+> I want to implement the highest possible level of security for my game.
